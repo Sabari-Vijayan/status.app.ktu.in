@@ -4,14 +4,14 @@
     "url": "https://ktu.edu.in",
     "icon": "https://icons.duckduckgo.com/ip3/ktu.edu.in.ico",
     "slug": "ktu-main-website",
-    "status": "up",
+    "status": "down",
     "uptime": "92.43%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "92.43%",
     "time": 4039,
-    "timeDay": 3854,
+    "timeDay": 4485,
     "timeWeek": 4369,
     "timeMonth": 3854,
     "timeYear": 4039,
@@ -54,7 +54,8 @@
       "2026-10-29": 1440,
       "2026-10-28": 1440,
       "2026-10-27": 1440,
-      "2026-10-26": 1056
+      "2026-10-26": 1056,
+      "2026-12-31": 1
     }
   },
   {
@@ -63,16 +64,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.ktu.edu.in.ico",
     "slug": "e-governance-portal",
     "status": "down",
-    "uptime": "96.19%",
+    "uptime": "96.15%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "77.54%",
-    "uptimeMonth": "94.83%",
-    "uptimeYear": "96.19%",
-    "time": 4029,
-    "timeDay": 726,
-    "timeWeek": 2905,
-    "timeMonth": 3584,
-    "timeYear": 4029,
+    "uptimeWeek": "75.89%",
+    "uptimeMonth": "94.45%",
+    "uptimeYear": "96.15%",
+    "time": 4028,
+    "timeDay": 763,
+    "timeWeek": 2838,
+    "timeMonth": 3555,
+    "timeYear": 4028,
     "dailyMinutesDown": {
       "2026-04-29": 52,
       "2026-04-30": 25,
@@ -114,7 +115,7 @@
       "2026-11-18": 45,
       "2026-11-26": 36,
       "2026-12-29": 466,
-      "2026-12-31": 358,
+      "2026-12-31": 524,
       "2026-12-30": 1440
     }
   },
@@ -123,14 +124,14 @@
     "url": "https://ktu.edu.in/eu/ex/result.htm",
     "icon": "https://icons.duckduckgo.com/ip3/ktu.edu.in.ico",
     "slug": "results-portal",
-    "status": "up",
-    "uptime": "91.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "91.31%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "91.30%",
+    "uptimeYear": "91.31%",
     "time": 2508,
-    "timeDay": 3010,
+    "timeDay": 1802,
     "timeWeek": 2800,
     "timeMonth": 2440,
     "timeYear": 2508,
@@ -168,7 +169,8 @@
       "2026-10-29": 1440,
       "2026-10-28": 1440,
       "2026-10-27": 1440,
-      "2026-10-26": 1056
+      "2026-10-26": 1056,
+      "2026-12-31": 1
     }
   },
   {
@@ -176,14 +178,14 @@
     "url": "https://ktu.edu.in/eu/auth/verification.htm",
     "icon": "https://icons.duckduckgo.com/ip3/ktu.edu.in.ico",
     "slug": "certificate-verification",
-    "status": "up",
+    "status": "down",
     "uptime": "91.32%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "91.32%",
     "time": 2392,
-    "timeDay": 4173,
+    "timeDay": 2332,
     "timeWeek": 2924,
     "timeMonth": 2542,
     "timeYear": 2392,
@@ -221,7 +223,8 @@
       "2026-10-29": 1440,
       "2026-10-28": 1440,
       "2026-10-27": 1440,
-      "2026-10-26": 1055
+      "2026-10-26": 1055,
+      "2026-12-31": 1
     }
   },
   {
@@ -229,14 +232,14 @@
     "url": "https://ktu.edu.in/eu/acad/academicCalendar.htm",
     "icon": "https://icons.duckduckgo.com/ip3/ktu.edu.in.ico",
     "slug": "academic-calendar",
-    "status": "up",
+    "status": "down",
     "uptime": "91.32%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "91.32%",
     "time": 2293,
-    "timeDay": 1923,
+    "timeDay": 1863,
     "timeWeek": 2060,
     "timeMonth": 2147,
     "timeYear": 2293,
@@ -274,7 +277,8 @@
       "2026-10-29": 1440,
       "2026-10-28": 1440,
       "2026-10-27": 1440,
-      "2026-10-26": 1055
+      "2026-10-26": 1055,
+      "2026-12-31": 1
     }
   }
 ]
